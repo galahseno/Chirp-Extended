@@ -1,0 +1,11 @@
+{
+    "Simulator Target Bundle": "com.seno.chirp",
+    "aps": {
+        "alert": {
+            "title": "Test Title",
+            "body": "Test Body"
+        },
+        "sound": "default",
+        "badge": 1
+    }
+}
